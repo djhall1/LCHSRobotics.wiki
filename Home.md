@@ -1,7 +1,7 @@
 Robots 2017/18 (FTC + FRC):
 
 * Important tools
-	**Git (Version Control)
+* Git (Version Control)
 		***Show branch tree
 		***Branching
 		***Migrating
